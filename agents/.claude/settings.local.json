@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:portal.1inch.dev)",
+      "WebFetch(domain:business.1inch.com)",
+      "WebFetch(domain:docs.1inch.io)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
