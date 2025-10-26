@@ -23,14 +23,9 @@ GuardianTrade revolutionizes crypto portfolio protection by introducing a multi-
   - `POST /chat` - Chat interface for commands
   - `GET /agent_messages` - Retrieve agent messages
 - **Features:** Real-time portfolio scanning, risk scoring, automated protection
+- **Agentverse Link** - https://agentverse.ai/agents/details/agent1qdhymgqqdgcddrrhayr4yll60nskd9yx8s9mhkj7kfkwnzh0m0dm585sp9q/profile
 
-### GuardianTrade MeTTa Agent  
-- **Name:** `guardian_metta_agent`
-- **Seed:** `guardian_metta_agent_seed_2025`
-- **Port:** `8101`
-- **Function:** Advanced reasoning and decision-making using MeTTa framework
-- **Capabilities:** Complex risk analysis, pattern recognition, automated decision trees
-- **Features:** Symbolic AI reasoning, knowledge graph processing, intelligent decision making
+
 
 > **Note:** Agent addresses are generated deterministically from their seeds when the agents start up. Run the agents to see their full addresses in the startup logs.
 
@@ -405,5 +400,3 @@ cd frontend && npm install && npm run dev
 **GuardianTrade: Because the best trade is the one that doesn't lose your money.**
 
 🛡️ *Your AI guardian is always watching, always protecting.*
-
-*Built with ❤️ for the Innovation Lab Hackathon*
