@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { WalletProvider } from "./WalletProvider";
-import "./globals.css";
+import './globals.css'; 
+
+
 
 export const metadata: Metadata = {
   title: "GuardianTrade - AI Risk Manager",
